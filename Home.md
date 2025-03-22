@@ -31,7 +31,7 @@ Versión actual: **v4.0**
 
 ## ✍️ Créditos
 
-> **[NOTA]** En memoria de **Daniel Dumile (MF DOOM)**  
+> **[!NOTA]** En memoria de **Daniel Dumile (MF DOOM)**  
 > “All Caps when you spell the man’s name.”
 
 ---
