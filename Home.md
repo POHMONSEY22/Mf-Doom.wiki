@@ -33,10 +33,11 @@ Versión actual: **v4.0**
 
 > [!NOTE] 
 > En memoria de **Daniel Dumile (MF DOOM)
+---
 > [!IMPORTANT] 
 > “All Caps when you spell the man’s name.”
 
----
+
 
 ¡Gracias por visitar la wiki!  
 Para comenzar, puedes navegar los archivos o contribuir al proyecto.
